@@ -7,8 +7,7 @@ function SessionCounter() {
     setStudyCount((c) => c + 1);
   }
   function handleSubs() {
-    if (studyCount === 0) return;
-    setStudyCount((c) => c - 1);
+    setStudyCount((c) => (c > 0 ? c - 1 : c));
   }
   return (
     <div>
